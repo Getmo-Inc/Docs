@@ -223,7 +223,7 @@ Isso é feito na linha: *packages.add(new MyAppPackage());*
 
 A seguir apresentamos os passos necessários para integrar a SDK iOS da solução Smartpromo ao seu projeto de aplicação.
 
-__Passo 1.__ É necessário configurar a dependência da sdk Smartpromo no seu projeto. SmartPromo é compatível com `iOS 14+`.
+__Passo 1.__ É necessário configurar a dependência da sdk Smartpromo no seu projeto. SmartPromo é compatível com `iOS 15+`.
 
 #### Swift Package Manager
 1. No Xcode, vá em **File → Add Package Dependencies...**
